@@ -1,0 +1,50 @@
+{
+  "name": "goldbean-utils",
+  "version": "1.0.0",
+  "description": "🫘 10 practical MCP utility tools — JSON, date, hash, crypto, text, regex, color, CSV, diff, file. Standalone, zero dependencies, MIT open source.",
+  "type": "module",
+  "main": "dist/index.js",
+  "bin": {
+    "goldbean-utils": "dist/index.js"
+  },
+  "files": [
+    "dist",
+    "README.md"
+  ],
+  "scripts": {
+    "build": "node build.js",
+    "start": "node dist/index.js",
+    "prepublishOnly": "npm run build"
+  },
+  "keywords": [
+    "mcp",
+    "modelcontextprotocol",
+    "goldbean",
+    "x402",
+    "utilities",
+    "json",
+    "hash",
+    "crypto",
+    "datetime",
+    "regex",
+    "color",
+    "csv",
+    "diff",
+    "developer-tools",
+    "ai-tools",
+    "claude",
+    "claude-desktop"
+  ],
+  "author": "GoldBean (GB)",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/wuzenghai616-lang/goldbean-utils"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.29.0"
+  }
+}
